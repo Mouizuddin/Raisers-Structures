@@ -115,11 +115,11 @@ a {
 
 .eyebrow,
 .kicker {
-    font-size: 16px;
+    font-size: 10px;
     letter-spacing: .2em;
     text-transform: uppercase;
     color: var(--gold);
-    font-weight: 900
+    font-weight: 700
 }
 
 .hero h1 {
@@ -200,9 +200,9 @@ a {
 }
 
 .copy {
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.9;
-    color: black
+    color: var(--muted)
 }
 
 .stats {
@@ -374,7 +374,6 @@ a {
 }
 
 .tags {
-    
     display: flex;
     gap: 8px;
     flex-wrap: wrap;
@@ -973,4 +972,209 @@ a {
     color: #94663e;
     text-decoration: underline;
     text-underline-offset: 2px
+}
+
+
+/* Investment opportunities */
+.investment-section {
+    padding: clamp(64px, 8vw, 112px) 0;
+    background: #f0eee8;
+    color: #172d3d
+}
+
+.investment-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 28px;
+    margin-bottom: 34px
+}
+
+.investment-heading h2 {
+    margin: 10px 0 12px;
+    max-width: 720px
+}
+
+.investment-heading p {
+    max-width: 650px;
+    margin: 0;
+    color: #59636a;
+    line-height: 1.7
+}
+
+.investment-note {
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #9a704d;
+    white-space: nowrap;
+    padding-bottom: 8px
+}
+
+.investment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px
+}
+
+.investment-card {
+    background: #fff;
+    border: 1px solid rgba(23, 45, 61, .12);
+    min-width: 0;
+    display: flex;
+    flex-direction: column
+}
+
+.investment-image {
+    height: clamp(220px, 28vw, 360px);
+    position: relative;
+    overflow: hidden;
+    background: #d8d8d2
+}
+
+.investment-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .7s ease
+}
+
+.investment-card:hover .investment-image img {
+    transform: scale(1.035)
+}
+
+.investment-image .image-note {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    background: rgba(20, 35, 46, .82);
+    color: #fff;
+    padding: 7px 10px;
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase
+}
+
+.investment-copy {
+    padding: clamp(22px, 3vw, 34px);
+    display: flex;
+    flex-direction: column;
+    flex: 1
+}
+
+.investment-meta {
+    font-size: 10px;
+    letter-spacing: .16em;
+    color: #a47750;
+    font-weight: 700
+}
+
+.investment-copy h3 {
+    font-size: clamp(22px, 2.4vw, 30px);
+    line-height: 1.18;
+    margin: 12px 0
+}
+
+.investment-summary {
+    color: #59636a;
+    line-height: 1.65;
+    margin: 0 0 22px
+}
+
+.investment-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    padding: 17px 0;
+    border-top: 1px solid #e3e2dc;
+    border-bottom: 1px solid #e3e2dc;
+    margin-top: auto
+}
+
+.investment-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0
+}
+
+.investment-stats strong {
+    font-size: clamp(14px, 1.5vw, 19px);
+    color: #172d3d;
+    white-space: nowrap
+}
+
+.investment-stats span {
+    font-size: 10px;
+    color: #777f82;
+    line-height: 1.35
+}
+
+.investment-download {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: #172d3d;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: .04em;
+    transition: background .2s ease
+}
+
+.investment-download:hover {
+    background: #9a704d
+}
+
+.investment-download span {
+    font-size: 18px
+}
+
+.investment-disclaimer {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #737b7e;
+    margin: 20px 0 0;
+    max-width: 1000px
+}
+
+@media(max-width:760px) {
+    .investment-heading {
+        display: block
+    }
+
+    .investment-note {
+        display: inline-block;
+        margin-top: 18px
+    }
+
+    .investment-grid {
+        grid-template-columns: 1fr
+    }
+
+    .investment-image {
+        height: 250px
+    }
+
+    .investment-stats strong {
+        font-size: 15px
+    }
+}
+
+@media(max-width:420px) {
+    .investment-stats {
+        gap: 6px
+    }
+
+    .investment-stats span {
+        font-size: 9px
+    }
+
+    .investment-stats strong {
+        font-size: 13px
+    }
 }
